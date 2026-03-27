@@ -154,7 +154,7 @@ void setup() {
   Serial2.setRX(9);
   Serial2.setTX(8);
   pinMode(9, INPUT_PULLUP);
-  Serial2.begin(4800);
+  Serial2.begin(57600);
   // SoftSerial.begin(57600);
   Serial.begin(57600);
 
