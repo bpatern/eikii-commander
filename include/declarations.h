@@ -1,0 +1,16 @@
+void midiMath();
+void recvWithStartEndMarkers();
+void parseData();
+void graphics();
+void auxiliary();
+void camera();
+void takeUp();
+void dataConv();
+void singleframeUI();
+void idle();
+void active();
+void opticalPrinterUI();
+void parseColorString();
+void convertToBW();
+void brightnessReadOut();
+void LEDoff();
